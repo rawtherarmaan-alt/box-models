@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            padding: 4%;
+        }
+        .container div{
+            border: 1px solid #000;
+            width: fit-content;
+            padding: 25px 75px;
+        }
+        div h1{
+            margin: 0;
+        }
+
+        .p1{
+            margin: 25px; /*single value in padding property is for all sides top right bottom and left sides*/
+        }
+
+        .p2{
+            margin: 25px 50px; /*first is for vertical sides (top and bottom) and second value is for horizontal sides (left and right sides)*/
+        }
+
+        .p3{
+            margin: 25px 50px 75px; /*first value is for top and second value is for horizontal (both left and right sides) and last value is for bottom*/
+        }
+
+        .p4{
+            margin: 25px 50px 75px 100px; /*first value is for top and second value is for right and third value is for bottom and last value that is fourth value is for left sides*/
+        }
+
+    </style>
+</head>
+<body>
+    <center>
+        <h1>Margin</h1>
+        <p>Margin is the space around the border or space around the element box</p>
+    </center>
+    <hr>
+
+   <section class="container">
+
+     <div class="p1">
+        <h1>box1</h1>
+    </div>
+    <div class="p2">
+        <h1>box2</h1>
+    </div>
+    <div class="p3">
+        <h1>box3</h1>
+    </div>
+    <div class="p4">
+        <h1>box4</h1>
+    </div>
+
+   </section>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        hr{
+            padding: 0.5px;
+            border: none;
+            background-color: rgb(255, 149, 0);
+        }
+
+         .container{
+            padding: 4%;
+        }
+        .container div{
+            margin: auto;
+            margin-bottom: 10px;
+            width: fit-content;
+            background-color: lightsalmon;
+            padding: 25px 75px;
+        }
+        .container div h1{
+            margin: 0;
+        }
+
+        .p1{
+            border-width: 10px;
+            border-color: black;/*single value in padding property is for all sides top right bottom and left sides*/
+            border-style: solid;
+        }
+
+        .p2{
+            border-width: 10px;
+            border-color: black blue;/*first is for vertical sides (top and bottom) and second value is for horizontal sides (left and right sides)*/
+            border-style: solid;
+        }
+
+        .p3{
+            border-width: 10px;
+            border-color: green black blue;/*first value is for top and second value is for horizontal (both left and right sides) and last value is for bottom*/
+            border-style: dashed;
+        }
+
+        .p4{
+            border-width: 10px;
+            border-color: green blue red black;/*first value is for top and second value is for right and third value is for bottom and last value that is fourth value is for left sides*/
+            border-style: dotted;
+        }
+    </style>
+</head>
+<body>
+    <center>
+        <h1>Border</h1>
+        <p>border is a  visual line between the  padding and margin of the element box or visual line around the padding</p>
+    </center>
+    <hr>
+
+    <section class="container">
+
+     <div class="p1">
+        <h1>box1</h1>
+    </div>
+    <div class="p2">
+        <h1>box2</h1>
+    </div>
+    <div class="p3">
+        <h1>box3</h1>
+    </div>
+    <div class="p4">
+        <h1>box4</h1>
+    </div>
+
+   </section>
+</body>
+</html>

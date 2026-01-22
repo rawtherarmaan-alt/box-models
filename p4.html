@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .dropdown-menu{
+            width: 250px;
+            background-color: white;
+            padding: 0;
+            box-shadow: 0px 0px 10px #adadad;
+            border-top: 10px solid tomato;
+
+            display: none;
+        }
+        .dropdown-menu li{
+            padding: 10px;
+            border-bottom: 1px solid lightgray;
+            list-style-type: none;
+            cursor: pointer;
+            transition: 0.6s;
+        }
+
+        .dropdown{
+            width: fit-content;
+        }
+
+        .dropdown:hover .dropdown-menu{
+            display: block;
+        }
+
+
+        .dropdown-menu li:hover{
+            background-color: rgb(17, 103, 177);
+            color: white;
+            padding-left: 25px;
+        }
+        
+    </style>
+</head>
+<body>
+    <header>
+        <div class="dropdown">
+            <a href="#">tour</a>
+
+            <ul class="dropdown-menu">
+                <li>Destination</li>
+                <li>Tour Packages</li>
+                <li>Package Offer</li>
+                <li>Package Details</li>
+                <li>Tour Cart</li>
+                <li>Package Booking</li>
+                <li>Confirmation</li>
+            </ul>
+        </div>
+
+
+        <div class="dropdown">
+            <button>Pages</button>
+
+            <div class="dropdown-menu">
+                <li>about us</li>
+                <li>contact us</li>
+                <li>services</li>
+            </div>
+        </div>
+    </header>
+</body>
+</html>
